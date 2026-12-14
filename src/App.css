@@ -1,0 +1,38 @@
+*{
+    font-size:2vw;
+    font-family:Cambria;
+    text-align:center;
+}
+
+body{
+    background-color:azure;
+}
+
+.btn{
+    margin:2%;
+}
+
+.fc{
+    border:solid;
+    padding:2%;
+    width:60%;
+    margin:auto;
+    border-radius:20px;
+    background-color:white;
+}
+
+input[type=radio]{
+    height:20px;
+    width:2%;
+    margin:1%;
+}
+
+input[type=checkbox]{
+    height:20px;
+    width:2%;
+    margin:1%;
+}
+
+textarea{
+    resize:None;
+}
